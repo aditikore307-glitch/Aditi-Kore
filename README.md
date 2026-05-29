@@ -85,7 +85,7 @@ aditi = {
 
 ---
 
-## 🎯 My 2025 Learning Goals
+## 🎯 My 2026 Learning Goals
 
 - [ ] 🐍 Complete Python fundamentals
 - [ ] 📊 Learn Pandas & NumPy for data analysis
